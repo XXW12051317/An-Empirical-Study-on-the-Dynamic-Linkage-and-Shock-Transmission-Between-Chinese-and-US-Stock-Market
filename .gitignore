@@ -1,0 +1,17 @@
+# Office / Word 临时锁文件
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# EViews 自动备份与个人界面缓存
+*.~f1
+*.~rg
+*.evsettings
+*_Snapshots/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 原始压缩备份包（可选，如不需要上传大压缩包可保留此行）
+*.zip

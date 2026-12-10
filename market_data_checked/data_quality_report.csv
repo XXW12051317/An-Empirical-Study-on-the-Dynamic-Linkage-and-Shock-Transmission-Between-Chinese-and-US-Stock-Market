@@ -1,0 +1,5 @@
+﻿series,name,source,source_code,source_rows,valid_rows_after_cleaning,first_date,last_date,invalid_date_rows,missing_close_rows,nonpositive_close_rows,duplicate_date_rows_removed,source_code_check,min_close,max_close,daily_return_observations,weekly_return_observations,daily_common_sample_observations
+SSE_Composite,上证综指,BaoStock,sh.000001,2899,2899,2015-01-05,2026-12-08,0,0,0,0,通过,2464.362,5166.35,2898,610,2344
+Shenzhen_Component,深证成指,BaoStock,sz.399001,2899,2899,2015-01-05,2026-12-08,0,0,0,0,通过,7089.44,18098.27,2898,610,2344
+NASDAQ_Composite,纳斯达克综合指数,FRED,NASDAQCOM,3001,3001,2015-01-02,2026-12-07,0,0,0,0,未提供代码列,4266.84,27599.89,3000,623,2344
+SP500,标普500,FRED,SP500,2512,2512,2016-12-08,2026-12-07,0,0,0,0,未提供代码列,2237.4,7818.93,2511,522,2344

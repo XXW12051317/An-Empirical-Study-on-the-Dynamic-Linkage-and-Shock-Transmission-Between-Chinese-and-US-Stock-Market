@@ -1,0 +1,5 @@
+﻿series,name,source,source_code,rows,first_date,last_date,missing_close
+SSE_Composite,上证综指,BaoStock,sh.000001,2899,2015-01-05,2026-12-08,0
+Shenzhen_Component,深证成指,BaoStock,sz.399001,2899,2015-01-05,2026-12-08,0
+NASDAQ_Composite,纳斯达克综合指数,FRED,NASDAQCOM,3001,2015-01-02,2026-12-07,0
+SP500,标普500,FRED,SP500,2512,2016-12-08,2026-12-07,0
